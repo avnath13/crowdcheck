@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <rect width="900" height="400" rx="14" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="899" height="399" rx="14" fill="none" stroke="#e5e7eb"/>
+
+  <text x="40" y="44" font-size="19" font-weight="700" fill="#111827">How crowd_check works</text>
+
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L8,3 L0,6 Z" fill="#9ca3af"/>
+    </marker>
+  </defs>
+
+  <!-- surfaces -->
+  <g>
+    <rect x="40" y="78" width="150" height="52" rx="8" fill="#eef2ff" stroke="#c7d2fe"/>
+    <text x="115" y="100" text-anchor="middle" font-size="13" font-weight="700" fill="#3730a3">MCP tool</text>
+    <text x="115" y="118" text-anchor="middle" font-size="11.5" fill="#4338ca">(agents call this)</text>
+
+    <rect x="40" y="146" width="150" height="46" rx="8" fill="#f9fafb" stroke="#e5e7eb"/>
+    <text x="115" y="174" text-anchor="middle" font-size="13" font-weight="600" fill="#374151">CLI · Python API</text>
+  </g>
+  <line x1="190" y1="135" x2="232" y2="135" stroke="#9ca3af" marker-end="url(#arrow)"/>
+
+  <!-- pipeline -->
+  <g>
+    <rect x="236" y="108" width="128" height="56" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+    <text x="300" y="132" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">1 · normalize</text>
+    <text x="300" y="150" text-anchor="middle" font-size="11" fill="#6b7280">the claim</text>
+  </g>
+  <line x1="364" y1="136" x2="404" y2="136" stroke="#9ca3af" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="408" y="90" width="150" height="92" rx="8" fill="#ecfeff" stroke="#a5f3fc"/>
+    <text x="483" y="114" text-anchor="middle" font-size="12.5" font-weight="700" fill="#155e75">2 · search</text>
+    <text x="483" y="133" text-anchor="middle" font-size="10.5" fill="#0e7490">last30days (recommended)</text>
+    <text x="483" y="150" text-anchor="middle" font-size="10" fill="#0e7490">Reddit · X · YouTube · HN</text>
+    <text x="483" y="164" text-anchor="middle" font-size="10" fill="#0e7490">TikTok · prediction markets</text>
+    <text x="483" y="178" text-anchor="middle" font-size="9.5" fill="#67797f">or native keyless fallback</text>
+  </g>
+  <line x1="558" y1="136" x2="598" y2="136" stroke="#9ca3af" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="602" y="108" width="128" height="56" rx="8" fill="#ffffff" stroke="#d1d5db"/>
+    <text x="666" y="132" text-anchor="middle" font-size="12.5" font-weight="600" fill="#111827">3 · classify</text>
+    <text x="666" y="150" text-anchor="middle" font-size="11" fill="#6b7280">stance per item</text>
+  </g>
+  <line x1="666" y1="164" x2="666" y2="206" stroke="#9ca3af" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="540" y="210" width="250" height="70" rx="8" fill="#fffbeb" stroke="#fde68a"/>
+    <text x="665" y="236" text-anchor="middle" font-size="12.5" font-weight="700" fill="#92400e">4 · calibrate</text>
+    <text x="665" y="256" text-anchor="middle" font-size="11" fill="#92400e">consensus (do people agree?)</text>
+    <text x="665" y="272" text-anchor="middle" font-size="11" fill="#92400e">confidence (enough signal?)</text>
+  </g>
+  <line x1="540" y1="245" x2="470" y2="245" stroke="#9ca3af" marker-end="url(#arrow)"/>
+
+  <g>
+    <rect x="230" y="206" width="230" height="112" rx="10" fill="#f0fdf4" stroke="#86efac"/>
+    <text x="345" y="232" text-anchor="middle" font-size="13.5" font-weight="700" fill="#166534">Contestation map</text>
+    <text x="345" y="254" text-anchor="middle" font-size="11" fill="#14532d">consensus · confidence · leaning</text>
+    <text x="345" y="272" text-anchor="middle" font-size="11" fill="#14532d">positions[] · market_signal</text>
+    <text x="345" y="290" text-anchor="middle" font-size="11" fill="#14532d">coverage · cited evidence[]</text>
+    <text x="345" y="308" text-anchor="middle" font-size="10.5" font-style="italic" fill="#4d7c4f">a typed contract - not true/false</text>
+  </g>
+
+  <text x="40" y="360" font-size="11.5" fill="#9ca3af">Every step is deterministic and auditable. Stance classification is pluggable (heuristic baseline or your own LLM).</text>
+  <text x="40" y="380" font-size="11.5" fill="#9ca3af">Search is powered by the last30days engine - github.com/mvanhorn/last30days-skill</text>
+</svg>

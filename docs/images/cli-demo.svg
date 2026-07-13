@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 584" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">
+  <rect width="780" height="584" rx="12" fill="#0d1117"/>
+  <rect x="0.5" y="0.5" width="779" height="583" rx="12" fill="none" stroke="#30363d"/>
+  <!-- title bar -->
+  <g>
+    <circle cx="26" cy="26" r="6" fill="#ff5f56"/>
+    <circle cx="46" cy="26" r="6" fill="#ffbd2e"/>
+    <circle cx="66" cy="26" r="6" fill="#27c93f"/>
+    <text x="390" y="30" text-anchor="middle" fill="#8b949e" font-size="12">crowdcheck - bash</text>
+  </g>
+  <line x1="0" y1="52" x2="780" y2="52" stroke="#21262d"/>
+  <text x="24" y="74" fill="#d29922" font-size="12">⚠ DEMO - bundled sample evidence, not a live search (install a provider for real results)</text>
+
+  <g font-size="13.5" transform="translate(0,24)">
+    <!-- command -->
+    <text x="24" y="82" fill="#8b949e">$</text>
+    <text x="40" y="82" fill="#e6edf3">crowdcheck <tspan fill="#7ee787">"AI agents will replace most junior dev jobs by 2027"</tspan> <tspan fill="#79c0ff">--demo</tspan></text>
+
+    <text x="24" y="116" fill="#c9d1d9"><tspan fill="#8b949e">claim  </tspan>AI agents will replace most junior developer jobs by 2027</text>
+
+    <!-- consensus bar: 0.06 -->
+    <text x="24" y="150" fill="#8b949e">consensus </text>
+    <text x="120" y="150" fill="#f0883e">█</text>
+    <text x="120" y="150" fill="#30363d"> ░░░░░░░░░░░░░░░░░░░░░░</text>
+    <text x="378" y="150" fill="#c9d1d9">0.06</text>
+    <text x="422" y="150" fill="#f0883e">(contested)</text>
+
+    <!-- confidence bar: 0.85 -->
+    <text x="24" y="174" fill="#8b949e">confidence</text>
+    <text x="120" y="174" fill="#3fb950">████████████████████</text>
+    <text x="120" y="174" fill="#30363d">                    ░░░░</text>
+    <text x="378" y="174" fill="#c9d1d9">0.85</text>
+    <text x="422" y="174" fill="#3fb950">(solid)</text>
+
+    <!-- read -->
+    <text x="24" y="212" fill="#e6edf3" font-weight="bold">→ Highly contested, no clear side;</text>
+    <text x="40" y="232" fill="#e6edf3" font-weight="bold">market puts it at 34%. Signal: strong.</text>
+
+    <!-- market -->
+    <text x="24" y="266" fill="#39c5cf">market  prediction market: 34%  "Will entry-level dev postings fall &gt;30% by 2027?"</text>
+
+    <!-- positions -->
+    <text x="24" y="300" fill="#8b949e">positions</text>
+
+    <text x="40" y="324" fill="#f0883e">－ dispute   40%  (3)</text>
+    <text x="72" y="344" fill="#c9d1d9">“Every cycle someone says juniors are finished. Agents can't own context…”</text>
+    <text x="72" y="362" fill="#6e7681" font-size="12">reddit (2,600), hackernews (1,240), bluesky (300)</text>
+
+    <text x="40" y="392" fill="#3fb950">＋ support   34%  (3)</text>
+    <text x="72" y="412" fill="#c9d1d9">“We stopped backfilling junior roles this year - agents close the tickets…”</text>
+    <text x="72" y="430" fill="#6e7681" font-size="12">reddit (1,980), youtube (51,000), hackernews (560)</text>
+
+    <text x="40" y="460" fill="#8b949e">≈ qualify   25%  (2)</text>
+    <text x="72" y="480" fill="#c9d1d9">“It's reshaping junior work, not deleting it - the role becomes agent-wrangling.”</text>
+    <text x="72" y="498" fill="#6e7681" font-size="12">x (910), x (720)</text>
+
+    <text x="24" y="532" fill="#6e7681" font-size="12">coverage  8 items · 5 sources (reddit, x, hackernews, youtube, bluesky) · 8 authors</text>
+  </g>
+</svg>

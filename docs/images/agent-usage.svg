@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 540" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <rect width="780" height="540" rx="14" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="779" height="539" rx="14" fill="none" stroke="#e5e7eb"/>
+
+  <text x="28" y="38" font-size="14" font-weight="700" fill="#111827">Inside your agent</text>
+  <text x="150" y="38" font-size="12.5" fill="#9ca3af">Claude Code · Cursor · VS Code · Codex - the agent calls the tool on its own</text>
+
+  <!-- user bubble -->
+  <g>
+    <rect x="250" y="58" width="502" height="60" rx="12" fill="#eef2ff"/>
+    <text x="270" y="84" font-size="13" fill="#3730a3">Is it true AI agents will replace most junior devs by 2027?</text>
+    <text x="270" y="104" font-size="13" fill="#3730a3">Should I plan headcount around that?</text>
+    <text x="740" y="112" text-anchor="end" font-size="10.5" fill="#818cf8">you</text>
+  </g>
+
+  <!-- tool call chip -->
+  <g>
+    <rect x="28" y="138" width="724" height="92" rx="10" fill="#0d1117"/>
+    <text x="46" y="164" font-size="12" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#7ee787">⏵ tool call · crowd_check</text>
+    <text x="46" y="186" font-size="12" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#8b949e">  claim = "AI agents will replace most junior developer jobs by 2027"</text>
+    <text x="46" y="210" font-size="12" font-family="ui-monospace,Menlo,Consolas,monospace" fill="#c9d1d9">  ← consensus <tspan fill="#f0883e">0.06</tspan>  ·  confidence <tspan fill="#3fb950">0.85</tspan>  ·  leaning <tspan fill="#e6edf3">split</tspan>  ·  market <tspan fill="#39c5cf">34%</tspan></text>
+  </g>
+
+  <!-- assistant bubble -->
+  <g>
+    <rect x="28" y="250" width="612" height="256" rx="12" fill="#f6f8fa" stroke="#e5e7eb"/>
+    <text x="48" y="278" font-size="10.5" fill="#9ca3af">agent</text>
+    <text x="48" y="304" font-size="13.5" font-weight="700" fill="#b45309">I wouldn't plan around it as settled - it's genuinely contested.</text>
+
+    <text x="48" y="332" font-size="13" fill="#374151">I checked the last 30 days across Reddit, Hacker News, X and a real-money</text>
+    <text x="48" y="352" font-size="13" fill="#374151">prediction market. The signal is <tspan font-weight="700">strong</tspan> (confidence 0.85), but the crowd is</text>
+    <text x="48" y="372" font-size="13" fill="#374151">deeply <tspan font-weight="700">split</tspan> (consensus 0.06):</text>
+
+    <text x="64" y="398" font-size="13" fill="#b91c1c">•  40% dispute</text>
+    <text x="170" y="398" font-size="13" fill="#4b5563">agents create review load, they don't delete the role</text>
+    <text x="64" y="420" font-size="13" fill="#15803d">•  34% support</text>
+    <text x="170" y="420" font-size="13" fill="#4b5563">teams already cutting junior reqs, agents close the tickets</text>
+    <text x="64" y="442" font-size="13" fill="#6b7280">•  25% qualify</text>
+    <text x="170" y="442" font-size="13" fill="#4b5563">"it depends on the org and what 'most' means"</text>
+
+    <text x="48" y="472" font-size="13" fill="#374151">The market only prices it at <tspan font-weight="700">34%</tspan>. So: plan for change, but don't state</text>
+    <text x="48" y="492" font-size="13" fill="#374151">"juniors are going away" as fact - the evidence doesn't support that yet.</text>
+  </g>
+
+  <text x="660" y="392" font-size="11.5" font-style="italic" fill="#9ca3af">the agent hedges</text>
+  <text x="660" y="410" font-size="11.5" font-style="italic" fill="#9ca3af">instead of</text>
+  <text x="660" y="428" font-size="11.5" font-style="italic" fill="#9ca3af">confidently</text>
+  <text x="660" y="446" font-size="11.5" font-style="italic" fill="#9ca3af">hallucinating</text>
+</svg>

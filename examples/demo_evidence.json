@@ -1,0 +1,92 @@
+{
+  "claim": "AI agents will replace most junior developer jobs by 2027",
+  "note": "Bundled sample so `crowdcheck --demo` runs offline with zero setup. Pre-labeled stances mirror what a stance classifier would produce. `source` is kept generic ('prediction market') here; a real run cites the specific market by name.",
+  "market_signal": {
+    "question": "Will entry-level software-dev job postings fall more than 30% by end of 2027?",
+    "probability": 0.34,
+    "source": "prediction market",
+    "url": ""
+  },
+  "evidence": [
+    {
+      "platform": "reddit",
+      "text": "We stopped backfilling junior roles this year - agents close most of the tickets juniors used to pick up.",
+      "author": "u/eng_lead",
+      "date": "2026-07-03",
+      "engagement": 1980,
+      "stance": "support",
+      "stance_confidence": 0.85,
+      "url": "https://reddit.com/r/ExperiencedDevs/comments/aaa"
+    },
+    {
+      "platform": "hackernews",
+      "text": "Agents generate plausible code at scale, which means you need MORE people to review it, not fewer. This deletes nobody.",
+      "author": "hn_review",
+      "date": "2026-06-29",
+      "engagement": 1240,
+      "stance": "dispute",
+      "stance_confidence": 0.82,
+      "url": "https://news.ycombinator.com/item?id=111"
+    },
+    {
+      "platform": "x",
+      "text": "Depends heavily on the org. Fast product shops, maybe. Regulated or enterprise codebases, no chance. 'Most' is doing a lot of work in that sentence.",
+      "author": "@shipsdaily",
+      "date": "2026-07-06",
+      "engagement": 720,
+      "stance": "qualify",
+      "stance_confidence": 0.74,
+      "url": "https://x.com/shipsdaily/status/1"
+    },
+    {
+      "platform": "youtube",
+      "text": "Our 5-person team ships like it's 12 now. We quietly cancelled the three junior reqs we had open for this year.",
+      "author": "StartupTeardowns",
+      "date": "2026-06-22",
+      "engagement": 51000,
+      "stance": "support",
+      "stance_confidence": 0.8,
+      "url": "https://youtube.com/watch?v=zzz"
+    },
+    {
+      "platform": "reddit",
+      "text": "Every cycle someone says juniors are finished. Agents can't own context, get paged at 2am, or take responsibility for a decision.",
+      "author": "u/greybeard",
+      "date": "2026-07-09",
+      "engagement": 2600,
+      "stance": "dispute",
+      "stance_confidence": 0.83,
+      "url": "https://reddit.com/r/ExperiencedDevs/comments/bbb"
+    },
+    {
+      "platform": "x",
+      "text": "It's reshaping junior work, not deleting it. The entry-level role is becoming 'agent wrangler' - review, spec, and correction.",
+      "author": "@devfutures",
+      "date": "2026-07-07",
+      "engagement": 910,
+      "stance": "qualify",
+      "stance_confidence": 0.72,
+      "url": "https://x.com/devfutures/status/2"
+    },
+    {
+      "platform": "hackernews",
+      "text": "Anecdata from three companies I advise: junior hiring is down ~40% and the work is going to agents plus a senior reviewer.",
+      "author": "hn_advisor",
+      "date": "2026-07-01",
+      "engagement": 560,
+      "stance": "support",
+      "stance_confidence": 0.77,
+      "url": "https://news.ycombinator.com/item?id=222"
+    },
+    {
+      "platform": "bluesky",
+      "text": "The bottleneck was never writing the code, it was understanding the system. Agents don't fix that, so juniors still get hired here.",
+      "author": "@staffeng.bsky.social",
+      "date": "2026-07-10",
+      "engagement": 300,
+      "stance": "dispute",
+      "stance_confidence": 0.79,
+      "url": "https://bsky.app/profile/x/post/3"
+    }
+  ]
+}

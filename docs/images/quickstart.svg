@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 250" font-family="ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif">
+  <rect width="920" height="250" rx="14" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="919" height="249" rx="14" fill="none" stroke="#e5e7eb"/>
+  <text x="28" y="34" font-size="16" font-weight="700" fill="#111827">Get started in 3 steps</text>
+  <text x="235" y="34" font-size="12.5" fill="#9ca3af">install once, then wire into your agent</text>
+
+  <!-- Panel 1 -->
+  <g>
+    <rect x="24" y="52" width="268" height="176" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+    <circle cx="48" cy="80" r="13" fill="#2563eb"/>
+    <text x="48" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">1</text>
+    <text x="72" y="85" font-size="14" font-weight="700" fill="#111827">Try it - offline</text>
+    <text x="40" y="112" font-size="11.5" fill="#6b7280">Instant. No keys, no network.</text>
+    <rect x="40" y="126" width="236" height="80" rx="7" fill="#0d1117"/>
+    <text x="54" y="150" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#7ee787">pip install crowdcheck</text>
+    <text x="54" y="182" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#e6edf3">crowdcheck "your claim"</text>
+    <text x="54" y="197" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#79c0ff">  --demo</text>
+  </g>
+  <text x="305" y="145" font-size="20" fill="#cbd5e1">→</text>
+
+  <!-- Panel 2 -->
+  <g>
+    <rect x="326" y="52" width="268" height="176" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+    <circle cx="350" cy="80" r="13" fill="#16a34a"/>
+    <text x="350" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">2</text>
+    <text x="374" y="85" font-size="14" font-weight="700" fill="#111827">Go live</text>
+    <text x="342" y="112" font-size="11.5" fill="#6b7280">Keyless fallback, or last30days.</text>
+    <rect x="342" y="126" width="236" height="80" rx="7" fill="#0d1117"/>
+    <text x="356" y="158" font-size="11" font-family="ui-monospace,Menlo,monospace" fill="#e6edf3">crowdcheck "your claim"</text>
+    <text x="356" y="190" font-size="10.5" font-family="ui-monospace,Menlo,monospace" fill="#8b949e"># real engagement-scored map</text>
+  </g>
+  <text x="607" y="145" font-size="20" fill="#cbd5e1">→</text>
+
+  <!-- Panel 3 -->
+  <g>
+    <rect x="628" y="52" width="268" height="176" rx="10" fill="#f9fafb" stroke="#e5e7eb"/>
+    <circle cx="652" cy="80" r="13" fill="#7c3aed"/>
+    <text x="652" y="85" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">3</text>
+    <text x="676" y="85" font-size="14" font-weight="700" fill="#111827">Use in your agent</text>
+    <text x="644" y="112" font-size="11.5" fill="#6b7280">MCP - the agent calls it itself.</text>
+    <rect x="644" y="126" width="236" height="80" rx="7" fill="#0d1117"/>
+    <text x="658" y="150" font-size="10.5" font-family="ui-monospace,Menlo,monospace" fill="#e6edf3">claude mcp add crowdcheck</text>
+    <text x="658" y="166" font-size="10.5" font-family="ui-monospace,Menlo,monospace" fill="#79c0ff">  -- crowdcheck-mcp</text>
+    <text x="658" y="194" font-size="10.5" font-family="ui-monospace,Menlo,monospace" fill="#8b949e"># tool: crowd_check</text>
+  </g>
+</svg>
